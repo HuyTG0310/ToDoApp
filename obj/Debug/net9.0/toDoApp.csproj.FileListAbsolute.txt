@@ -1,0 +1,14 @@
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\bin\Debug\net9.0\toDoApp.exe
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\bin\Debug\net9.0\toDoApp.deps.json
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\bin\Debug\net9.0\toDoApp.runtimeconfig.json
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\bin\Debug\net9.0\toDoApp.dll
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\bin\Debug\net9.0\toDoApp.pdb
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.AssemblyInfoInputs.cache
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.AssemblyInfo.cs
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.csproj.CoreCompileInputs.cache
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.dll
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\refint\toDoApp.dll
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.pdb
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\toDoApp.genruntimeconfig.cache
+D:\DotNetCyberSoft\Buổi 8\excercise\toDoApp\obj\Debug\net9.0\ref\toDoApp.dll
